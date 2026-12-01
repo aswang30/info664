@@ -8,16 +8,16 @@
 <body>This project required collecting and analyzing ICE facilities data and Census data on the boundaries of every congressional district in effect from January 2025-2027 in the United States, which included utilizing Python libraries. These libraries include requests, pandas, and Plotly.</body>
 
 <h3>Imports</h3>
-<body>‘plotly.express’ as px
+<ul><li>‘plotly.express’ as px
 ‘plotly.graph_objects’ as go
 ‘pandas’ as pd
-‘json’
-</body>
+‘json’<li>
+</ul>
 
 <h2>Further Uses</h2>
 <body>Text here</body>
 <h2>Files List</h2>
-<body>- Used the 119th Congressional Districts dataset by the U.S. Department of Transportation (USDOT)/Bureau of Transportation Statistics (BTS) National Transportation Atlas Database (NTAD) that provides the boundaries of every congressional district in effect from January 2025-2027 in the United States (https://data-usdot.opendata.arcgis.com/datasets/usdot::congressional-districts/about) 
+<ul><li>Used the 119th Congressional Districts dataset by the U.S. Department of Transportation (USDOT)/Bureau of Transportation Statistics (BTS) National Transportation Atlas Database (NTAD) that provides the boundaries of every congressional district in effect from January 2025-2027 in the United States (https://data-usdot.opendata.arcgis.com/datasets/usdot::congressional-districts/about) 
 
-- Used facilities.csv from the ICE Detention Trends Dataset by the Vera Institute of Justice (https://github.com/vera-institute/ice-detention-trends#facilitiescsv) 
-</body>
+Used facilities.csv from the ICE Detention Trends Dataset by the Vera Institute of Justice (https://github.com/vera-institute/ice-detention-trends#facilitiescsv) </li>
+</ul>
