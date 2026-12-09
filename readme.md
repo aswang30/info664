@@ -5,10 +5,11 @@
 <body>By analyzing data on the locations of ICE detention centers overlaid with data from the 119th Congressional Districts dataset, the aim is to garner more public oversight and accountability for where these detention centers are being built and operated and giving the public more autonomy in accessing and viewing this information. Currently, much of ICE activity, specifically within their detention centers, goes unreported. Having these records be easily accessible allows for the public to be more cognizant of any mistreatment taking place within ICE facilities, specifically if it is happening within the congressional district they live in. </body>
 <h2>Workflow</h2>
 <h3>Overview</h3>
-<body>This project required collecting and analyzing ICE facilities data and Census data on the boundaries of every congressional district in effect from January 2025-2027 in the United States, which included utilizing Python libraries. These libraries include requests, pandas, and Plotly.</body>
+<body>This project required collecting and analyzing ICE facilities data and Census data on the boundaries of every congressional district in effect from January 2025-2027 in the United States, which included utilizing Python libraries. These libraries include geopandas, requests, pandas, and Plotly.</body>
 
 <h3>Imports</h3>
 <ul><li>‘plotly.express’ as px</li>
+<li>‘geopandas' as gpd</li>
 <li>‘plotly.graph_objects’ as go</li>
 <li>‘pandas’ as pd</li>
 <li>‘json’</li>
